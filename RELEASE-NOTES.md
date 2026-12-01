@@ -1,5 +1,16 @@
 # Semantic Watchlist
 
+## 1.4.0
+
+Released on December 1, 2026.
+
+* Added compatibility with MediaWiki 1.46 and later and Semantic MediaWiki 7
+* Raised minimum MediaWiki version to 1.43
+* Raised minimum PHP version to 8.2
+* Added CSRF protection for the APIs that change data
+* Fixed email sending, group deletion and the Admin Links entry
+* Removed the Semantic MediaWiki requirement from composer.json
+
 ## 1.3.0
 
 Released on March 16, 2023.
